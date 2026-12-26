@@ -1,0 +1,12 @@
+{
+  "fake_inv.lua": {
+    "url": "https://raw.githubusercontent.com/fefe777i/Clmod/main/fake_inv.lua",
+    "version": 1,
+    "desc": "fake_inv"
+  },
+  "worldedit_menu.lua": {
+    "url": "https://raw.githubusercontent.com/fefe777i/Clmod/main/worldedit_menu.lua",
+    "version": 1,
+    "desc": "Меню WorldEdit: выбор блока с поиском, кнопка //s"
+  }
+}
