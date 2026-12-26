@@ -100,11 +100,11 @@ core.register_on_formspec_input(function(formname, fields)
 	end
 end)
 
-core.register_on_sending_chat_message(function(message)
-	if message == ".we" then
+core.register_chatcommand("we", {
+	description = "Меню WorldEdit: выбор блока + //s",
+	func = function()
 		filtered_blocks = we_blocks
 		search_text = ""
 		core.show_formspec("we_menu:main", build_formspec())
-		return true -- не отправлять ".we" на сервер
-	end
-end)
+	end,
+})
